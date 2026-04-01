@@ -1,0 +1,2 @@
+<?php
+// Technician model placeholder.

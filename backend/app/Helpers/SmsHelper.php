@@ -1,0 +1,2 @@
+<?php
+// SMS helper placeholder.

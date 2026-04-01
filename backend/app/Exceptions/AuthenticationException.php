@@ -1,0 +1,2 @@
+<?php
+// Authentication exception placeholder.

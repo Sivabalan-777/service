@@ -1,0 +1,2 @@
+<?php
+// Password helper placeholder.

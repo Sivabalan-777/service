@@ -1,0 +1,2 @@
+<?php
+// Refund model placeholder.

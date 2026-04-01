@@ -1,0 +1,2 @@
+<?php
+// Validation exception placeholder.

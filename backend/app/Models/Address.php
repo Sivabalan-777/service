@@ -1,0 +1,2 @@
+<?php
+// Address model placeholder.

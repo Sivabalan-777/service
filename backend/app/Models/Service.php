@@ -1,0 +1,2 @@
+<?php
+// Service model placeholder.

@@ -1,0 +1,2 @@
+<?php
+// Date helper placeholder.

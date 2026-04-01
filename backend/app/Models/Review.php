@@ -1,0 +1,2 @@
+<?php
+// Review model placeholder.
